@@ -1,0 +1,5 @@
+GET /health -> {'status': 'ok', 'modelo': 'halda-boosting', 'columnas': 26}
+GET /model-info -> {'n': 12330, 'columnas': 26, 'positivos': 1908}
+POST /predict {'PageValues': 0} -> {'probabilidad': 0.0582, 'compra': False}
+POST /predict {'PageValues': 80, 'ProductRelated': 60, 'ExitRates': 0.01} -> {'probabilidad': 0.8803, 'compra': True}
+servidor apagado
